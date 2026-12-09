@@ -25,7 +25,7 @@ final class Settings {
             Key.melt.rawValue: false,
             Key.behindWindows.rawValue: false,
             Key.overFullScreen.rawValue: true,
-            Key.showInScreenshots.rawValue: false,
+            Key.showInScreenshots.rawValue: true,
             Key.paused.rawValue: false,
         ])
         for k in [Key.intensity, .opacity, .flakeSize] {
